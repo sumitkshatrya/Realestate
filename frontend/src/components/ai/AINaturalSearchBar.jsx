@@ -67,13 +67,6 @@ const AINaturalSearchBar = ({ onApplySearch, className = "" }) => {
             </>
           )}
         </button>
-            </>
-          ) : (
-            <>
-              Find Match <FaArrowRight className="text-[10px]" />
-            </>
-          )}
-        </button>
       </form>
 
     </div>
